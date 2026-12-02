@@ -1,0 +1,458 @@
+
+/* DISEÑO GENERAL */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #090512, #211039, #090512);
+    font-family: Arial, sans-serif;
+    color: white;
+    text-align: center;
+    margin: 0;
+    padding: 30px 20px;
+}
+
+/* TITULO PRINCIPAL */
+h1 {
+    color: #f5d68b;
+    font-size: 38px;
+    letter-spacing: 2px;
+    margin: 20px auto;
+    padding: 25px;
+    background: linear-gradient(90deg, #24103d, #482269);
+    border: 1px solid #b58ad6;
+    border-radius: 15px;
+    box-shadow: 0 0 20px #7541a5;
+}
+
+/* FOTOGRAFIA */
+img {
+    width: 300px;
+    max-width: 90%;
+    height: auto;
+    display: block;
+    margin: 30px auto;
+    border-radius: 18px;
+    border: 3px solid #d5ad68;
+    box-shadow: 0 0 25px #7541a5;
+    transition: transform 0.4s;
+}
+
+img:hover {
+    transform: scale(1.04);
+}
+
+/* BIOGRAFIA */
+p {
+    background: rgba(255, 255, 255, 0.95);
+    color: #211039;
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 15px;
+    line-height: 1.8;
+    font-size: 17px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+}
+
+/* SUBTITULO */
+h2 {
+    color: #f5d68b;
+    font-size: 27px;
+    margin-top: 40px;
+}
+
+/* VIDEO */
+video {
+    display: block;
+    width: 700px;
+    max-width: 95%;
+    margin: 25px auto;
+    border: 3px solid #b58ad6;
+    border-radius: 15px;
+    box-shadow: 0 0 25px #7541a5;
+}
+
+/* ADAPTACION A CELULARES */
+@media (max-width: 600px) {
+    body {
+        padding: 15px 10px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    p {
+        font-size: 15px;
+        padding: 18px;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+}
+/* MENU DE NAVEGACION */
+.menu {
+    background: #24103d;
+    padding: 18px;
+    border-radius: 15px;
+    margin: 15px auto 30px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    border: 1px solid #b58ad6;
+}
+
+.menu a {
+    color: #f5d68b;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    background: #7541a5;
+    color: white;
+    transform: translateY(-3px);
+}/* SECCION DE CANCIONES */
+.canciones {
+    margin: 50px auto;
+    max-width: 1000px;
+}
+
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 25px;
+    align-items: stretch;
+}
+
+.tarjeta {
+    background: linear-gradient(145deg, #24103d, #482269);
+    border: 1px solid #b58ad6;
+    border-radius: 15px;
+    padding: 25px;
+    width: 280px;
+    box-shadow: 0 0 15px rgba(117, 65, 165, 0.5);
+    transition: transform 0.3s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-8px);
+}
+
+.tarjeta h3 {
+    color: #f5d68b;
+}
+
+.tarjeta p {
+    background: transparent;
+    color: white;
+    padding: 5px;
+    box-shadow: none;
+}
+
+.tarjeta a {
+    display: inline-block;
+    background: #d5ad68;
+    color: #211039;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.tarjeta a:hover {
+    background: white;
+}/* TRAYECTORIA MUSICAL */
+.trayectoria {
+    max-width: 850px;
+    margin: 60px auto;
+    padding: 20px;
+}
+
+.evento {
+    background: linear-gradient(120deg, #24103d, #482269);
+    border-left: 5px solid #d5ad68;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px 0;
+    text-align: left;
+    box-shadow: 0 0 15px rgba(117, 65, 165, 0.4);
+    transition: transform 0.3s;
+}
+
+.evento:hover {
+    transform: translateX(8px);
+}
+
+.evento h3 {
+    color: #f5d68b;
+    margin-top: 0;
+}
+
+.evento p {
+    background: transparent;
+    color: white;
+    padding: 0;
+    margin-bottom: 0;
+    box-shadow: none;
+}/* BOTON VOLVER ARRIBA */
+.volver-arriba {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 50px;
+    height: 50px;
+    background: #d5ad68;
+    color: #211039;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 0 15px #b58ad6;
+    transition: 0.3s;
+    z-index: 1000;
+}
+
+.volver-arriba:hover {
+    background: #7541a5;
+    color: white;
+    transform: translateY(-5px);
+}/* BOTON CAMBIAR TEMA */
+.boton-tema {
+    background: #d5ad68;
+    color: #211039;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 15px;
+    margin: 10px auto 25px;
+}
+
+.boton-tema:hover {
+    background: white;
+    transform: scale(1.05);
+}/* TEMA CLARO */
+body.tema-claro {
+    background: linear-gradient(135deg, #f5eaff, #ffffff, #eadcff);
+    color: #211039;
+}
+
+body.tema-claro h1 {
+    background: linear-gradient(90deg, #ffffff, #eadcff);
+    color: #482269;
+}
+
+body.tema-claro h2 {
+    color: #482269;
+}
+
+body.tema-claro .menu {
+    background: #eadcff;
+}
+
+body.tema-claro .menu a {
+    color: #482269;
+}
+
+body.tema-claro .tarjeta,
+body.tema-claro .evento {
+    background: linear-gradient(145deg, #ffffff, #eadcff);
+    color: #211039;
+}
+
+body.tema-claro .tarjeta p,
+body.tema-claro .evento p {
+    color: #211039;
+}
+
+body.tema-claro .tarjeta h3,
+body.tema-claro .evento h3 {
+    color: #7541a5;
+}/* GALERIA DE FOTOGRAFIAS */
+.galeria {
+    max-width: 1000px;
+    margin: 60px auto;
+}
+
+.fotos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.fotos img {
+    width: 280px;
+    height: 300px;
+    object-fit: cover;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.fotos img:hover {
+    transform: scale(1.08);
+}
+/* VISOR DE FOTOGRAFIAS */
+.visor {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.92);
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.visor img {
+    width: auto;
+    height: auto;
+    max-width: 95vw;
+    max-height: 92vh;
+    object-fit: contain;
+    border: 3px solid #d5ad68;
+    border-radius: 15px;
+}
+
+#cerrar-visor {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    color: white;
+    font-size: 45px;
+    cursor: pointer;
+}
+/* CARRUSEL DE FOTOGRAFIAS */
+.carrusel {
+    max-width: 750px;
+    margin: 60px auto;
+    text-align: center;
+}
+
+.contenedor-carrusel {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#foto-carrusel {
+    width: 500px;
+    max-width: 90%;
+    height: 350px;
+    object-fit: contain;
+    background: #090512;
+    border: 3px solid #d5ad68;
+    border-radius: 15px;
+    box-shadow: 0 0 25px #7541a5;
+}
+
+#anterior,
+#siguiente {
+    position: absolute;
+    background: #d5ad68;
+    color: #211039;
+    border: none;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+#anterior {
+    left: 5px;
+}
+
+#siguiente {
+    right: 5px;
+}.descripcion-musica {
+    color: #d8b4fe;
+    font-size: 17px;
+    margin: 15px auto 25px;
+    max-width: 700px;
+    line-height: 1.6;
+}.titulo-album {
+    color: #ffffff;
+    font-size: 23px;
+    font-weight: bold;
+    text-align: left;
+    margin: 65px 0 25px;
+    padding: 15px 20px;
+    background: linear-gradient(90deg, #6a0dad, #24103f);
+    border-left: 5px solid #d946ef;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(168, 85, 247, 0.25);
+    clear: both;
+    grid-column: 1 / -1;
+width: 100%;
+}
+.titulo-album {
+    display: block;
+    width: 100%;
+    flex: 0 0 100%;
+    margin: 55px 0 15px;
+    padding: 15px 20px;
+    color: white;
+    font-size: 23px;
+    text-align: left;
+    background: linear-gradient(90deg, #6a0dad, #24103f);
+    border-left: 5px solid #d946ef;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(168, 85, 247, 0.25);
+}
+/* ADAPTACIÓN PARA CELULARES */
+@media screen and (max-width: 768px) {
+
+    body {
+        padding: 15px 10px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    .tarjetas {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .tarjeta {
+        width: 100%;
+        max-width: 350px;
+        margin: auto;
+    }
+
+    .titulo-album {
+        font-size: 19px;
+        padding: 12px;
+    }
+
+    video {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+}
