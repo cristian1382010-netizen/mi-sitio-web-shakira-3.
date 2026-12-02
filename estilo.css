@@ -5,7 +5,7 @@
 }
 
 body {
-    background: linear-gradient(135deg, #090512, #211039, #090512);
+    background: #333333;
     font-family: Arial, sans-serif;
     color: white;
     text-align: center;
@@ -15,12 +15,12 @@ body {
 
 /* TITULO PRINCIPAL */
 h1 {
-    color: #f5d68b;
+    color: #222222;
     font-size: 38px;
     letter-spacing: 2px;
     margin: 20px auto;
     padding: 25px;
-    background: linear-gradient(90deg, #24103d, #482269);
+    background: #ffffff;
     border: 1px solid #b58ad6;
     border-radius: 15px;
     box-shadow: 0 0 20px #7541a5;
@@ -45,8 +45,8 @@ img:hover {
 
 /* BIOGRAFIA */
 p {
-    background: rgba(255, 255, 255, 0.95);
-    color: #211039;
+    background: #ffffff;
+    color: #222222;
     max-width: 850px;
     margin: 30px auto;
     padding: 25px;
@@ -413,46 +413,4 @@ width: 100%;
     border-left: 5px solid #d946ef;
     border-radius: 10px;
     box-shadow: 0 4px 15px rgba(168, 85, 247, 0.25);
-}
-/* ADAPTACIÓN PARA CELULARES */
-@media screen and (max-width: 768px) {
-
-    body {
-        padding: 15px 10px;
-    }
-
-    h1 {
-        font-size: 28px;
-    }
-
-    h2 {
-        font-size: 22px;
-    }
-
-    .tarjetas {
-        grid-template-columns: 1fr;
-        gap: 18px;
-    }
-
-    .tarjeta {
-        width: 100%;
-        max-width: 350px;
-        margin: auto;
-    }
-
-    .titulo-album {
-        font-size: 19px;
-        padding: 12px;
-    }
-
-    video {
-        width: 100%;
-        max-width: 100%;
-        height: auto;
-    }
-
-    img {
-        max-width: 100%;
-        height: auto;
-    }
 }
